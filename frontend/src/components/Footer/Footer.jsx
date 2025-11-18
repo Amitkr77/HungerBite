@@ -1,4 +1,3 @@
-import React from 'react'
 import './Footer.css'
 import { assets } from '../../assets/assets'
 
@@ -28,12 +27,12 @@ const Footer = () => {
             <h2>GET IN TOUCH</h2>
             <ul>
                 <li>+1-212-456-7890</li>
-                <li>contact@HungarFood.com</li>
+                <li>contact@HungarBite.com</li>
             </ul>
         </div>
       </div>
       <hr />
-      <p className="footer-copyright">Copyright 2024 © HungarFood.com - All Right Reserved.</p>
+      <p className="footer-copyright">Copyright 2024 © HungarBite.com - All Right Reserved.</p>
     </div>
   )
 }
